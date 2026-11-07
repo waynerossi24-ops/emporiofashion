@@ -1,0 +1,372 @@
+/* =========================================================
+   ESTILOS DO SITE EMPÓRIO FASHION
+   Cores usadas:
+   rosa claro  #f8c8d2  (cabeçalho)
+   rosa botão  #b5646f
+   verde botão #b9efb4
+   cinza       #d3d3d3  (rodapé)
+   ========================================================= */
+
+/* ---------- Configurações gerais ---------- */
+
+/* Tira as margens que o navegador coloca sozinho */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* a largura passa a incluir borda e espaçamento */
+}
+
+/* Faz a página "deslizar" quando clicamos no menu */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+}
+
+/* Imagens nunca ficam maiores que o espaço disponível */
+img {
+    max-width: 100%;
+}
+
+/* Títulos das seções (Categorias, Tendências...) */
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 44px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* ---------- Cabeçalho ---------- */
+
+.cabecalho {
+    background-color: #f8c8d2;
+    display: flex;                   /* coloca os itens lado a lado */
+    justify-content: space-between;  /* espalha: menu | logo | ícones */
+    align-items: center;             /* centraliza na vertical */
+    padding: 10px 20px;
+    position: sticky;                /* o cabeçalho fica preso no topo ao rolar */
+    top: 0;
+    z-index: 10;                     /* fica por cima do resto da página */
+}
+
+.menu a {
+    color: #111111;
+    text-decoration: none;  /* tira o sublinhado dos links */
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+/* :hover = quando o mouse passa por cima */
+.menu a:hover {
+    color: #b5646f;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.redes img {
+    width: 30px;
+    margin-left: 12px;
+}
+
+.redes a:hover img {
+    opacity: 0.6;
+}
+
+
+/* ---------- Banner ---------- */
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0;
+    padding: 50px 8%;
+    border-radius: 250px; /* bordas bem redondas, formato de pílula */
+    background: linear-gradient(#fcd3dc, #ffffff); /* degradê rosa → branco */
+}
+
+.banner-texto {
+    width: 45%;
+}
+
+.banner-texto h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.banner-texto p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.banner-fotos {
+    width: 50%;
+    position: relative; /* referência para posicionar a 2ª foto */
+    height: 420px;
+}
+
+.banner-fotos img {
+    width: 55%;
+    height: 330px;
+    object-fit: cover;  /* corta a foto sem deformar */
+    border: 2px solid #111111;
+    border-radius: 20px;
+    position: absolute; /* posição livre dentro de .banner-fotos */
+}
+
+.foto-1 {
+    top: 0;
+    left: 0;
+}
+
+.foto-2 {
+    bottom: 0;
+    right: 0;
+}
+
+
+/* ---------- Botões ---------- */
+
+.botao {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.botao:hover {
+    opacity: 0.8;
+}
+
+.botao-rosa {
+    background-color: #b5646f;
+    color: #ffffff;
+}
+
+.botao-verde {
+    background-color: #b9efb4;
+    color: #111111;
+}
+
+.botao-preto {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-radius: 0;
+    padding: 12px 60px;
+    margin-top: 25px;
+}
+
+
+/* ---------- Faixa de vantagens ---------- */
+
+.vantagens {
+    background-color: #fff3f5;
+    display: flex;
+    justify-content: center;
+    gap: 80px;          /* espaço entre os dois itens */
+    padding: 12px;
+}
+
+.vantagem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vantagem img {
+    width: 38px;
+}
+
+.vantagem p {
+    font-size: 14px;
+    text-align: center;
+}
+
+/* O <span> deixa o começo da frase rosa e em outra linha */
+.vantagem span {
+    display: block;
+    color: #b5646f;
+}
+
+
+/* ---------- Seções de produtos ---------- */
+
+.secao {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* Grade de fotos lado a lado; flex-wrap deixa "quebrar a linha" */
+.grade {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.foto-produto {
+    width: 230px;
+    height: 340px;
+    object-fit: cover;
+}
+
+.cartao {
+    width: 230px;
+}
+
+.cartao img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.etiqueta {
+    display: block;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.etiqueta:hover {
+    background-color: #b5646f;
+}
+
+
+/* ---------- Sobre Nós ---------- */
+
+.sobre {
+    max-width: 800px;
+    margin: 0 auto;     /* centraliza o bloco na tela */
+    text-align: left;
+}
+
+.sobre p,
+.sobre li {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.sobre ul {
+    list-style: none;   /* tira as bolinhas da lista */
+}
+
+
+/* ---------- Rodapé ---------- */
+
+.rodape {
+    background-color: #d3d3d3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+.rodape-logo {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+address {
+    font-style: normal; /* o navegador deixa <address> em itálico; aqui tiramos */
+}
+
+address p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.rodape .redes img {
+    margin-left: 0;
+    margin-right: 12px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.mapa {
+    width: 320px;
+    height: 280px;
+    border: 2px solid #111111;
+}
+
+
+/* =========================================================
+   CELULAR: regras que só valem em telas de até 768px
+   ========================================================= */
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-direction: column; /* um item embaixo do outro */
+        gap: 8px;
+    }
+
+    .menu {
+        text-align: center;
+    }
+
+    .banner {
+        flex-direction: column;
+        border-radius: 40px;
+        padding: 30px 6%;
+    }
+
+    .banner-texto,
+    .banner-fotos {
+        width: 100%;
+    }
+
+    .banner-texto h1 {
+        font-size: 30px;
+    }
+
+    .banner-fotos {
+        height: 360px;
+        margin-top: 20px;
+    }
+
+    .vantagens {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* No celular, 2 fotos por linha */
+    .grade {
+        gap: 15px;
+    }
+
+    .foto-produto,
+    .cartao {
+        width: 45%;
+    }
+
+    .foto-produto,
+    .cartao img {
+        height: 240px;
+    }
+
+    .mapa {
+        width: 100%;
+    }
+}
