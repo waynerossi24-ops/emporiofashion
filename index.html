@@ -1,29 +1,23 @@
 <!DOCTYPE html>
-<!-- Avisa ao navegador que este arquivo é HTML5 -->
 <html lang="pt-BR">
 
 <head>
-    <!-- O <head> guarda informações sobre a página. Nada daqui aparece na tela. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Empório Fashion - Moda feminina evangélica, casual e festa em São José do Rio Preto.">
     <title>Empório Fashion | Moda Feminina</title>
 
-    <!-- Fontes do Google Fonts: Poppins (textos) e Dancing Script (títulos) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- Liga o arquivo de estilos (CSS) a esta página -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ========== CABEÇALHO ========== -->
     <header class="cabecalho">
 
-        <!-- Menu de navegação: cada link leva para uma seção da página (pelo id) -->
         <nav class="menu">
             <a href="#categorias">Categorias</a>
             <a href="#tendencias">Tendências</a>
@@ -32,12 +26,10 @@
             <a href="#contato">Contato</a>
         </nav>
 
-        <!-- Logotipo: clicar nele volta para o topo -->
         <a href="#topo" class="logo">
             <img src="img/logo.png" alt="Logotipo Empório Fashion">
         </a>
 
-        <!-- Ícones das redes sociais. target="_blank" abre em outra aba -->
         <div class="redes">
             <a href="https://wa.me/5517999999999" target="_blank"><img src="img/icone-whatsapp.png" alt="WhatsApp"></a>
             <a href="https://www.instagram.com/emporio.fashiion" target="_blank"><img src="img/icone-instagram.png" alt="Instagram"></a>
@@ -45,17 +37,13 @@
         </div>
     </header>
 
-
-    <!-- ========== CONTEÚDO PRINCIPAL ========== -->
     <main id="topo">
 
-        <!-- ----- Banner de destaque ----- -->
         <section class="banner">
             <div class="banner-texto">
                 <h1>Delicadeza em cada detalhe</h1>
-                <p>Moda feminina do infantil ao adulto, para viver cada momento com leveza, beleza e graça.</p>
+                <p>Moda feminina do infantil ao adulto, para viver cada momento com leveza e graça.</p>
 
-                <!-- Links com aparência de botão (o visual vem do CSS) -->
                 <a href="#categorias" class="botao botao-rosa">Conheça as coleções</a>
                 <a href="https://wa.me/5517999999999" target="_blank" class="botao botao-verde">Fale no WhatsApp</a>
             </div>
@@ -66,7 +54,6 @@
             </div>
         </section>
 
-        <!-- ----- Faixa de vantagens ----- -->
         <section class="vantagens">
             <div class="vantagem">
                 <img src="img/icone-caminhao.png" alt="">
@@ -78,54 +65,49 @@
             </div>
         </section>
 
-        <!-- ----- Categorias ----- -->
         <section id="categorias" class="secao">
             <h2>Categorias</h2>
 
             <div class="grade">
-                <!-- Cada categoria é um "cartão" com foto e nome -->
                 <div class="cartao">
-                    <img src="img/categoria-evangelica.jpg" alt="Look de moda evangélica">
+                    <img src="img/categoria-evangelica.jpg" alt="Look de moda evangélica com blusa vinho e saia bege">
                     <a href="#novas-colecoes" class="etiqueta">Moda Evangélica</a>
                 </div>
                 <div class="cartao">
-                    <img src="img/categoria-casual.jpg" alt="Look de moda casual">
+                    <img src="img/categoria-casual.jpg" alt="Look de moda casual com vestido azul claro">
                     <a href="#novas-colecoes" class="etiqueta">Moda Casual</a>
                 </div>
                 <div class="cartao">
-                    <img src="img/categoria-festa.jpg" alt="Look de moda festa">
+                    <img src="img/categoria-festa.jpg" alt="Look de moda festa com vestido longo lilás">
                     <a href="#novas-colecoes" class="etiqueta">Moda Festa</a>
                 </div>
             </div>
         </section>
 
-        <!-- ----- Tendências ----- -->
         <section id="tendencias" class="secao">
             <h2>Tendências</h2>
 
             <div class="grade">
-                <img src="img/tendencia-1.jpg" alt="Tendência: vestido vermelho longo" class="foto-produto">
+                <img src="img/tendencia-1.jpg" alt="Tendência: vestido vermelho longo com botões" class="foto-produto">
                 <img src="img/tendencia-2.jpg" alt="Tendência: vestido salmão com cinto" class="foto-produto">
-                <img src="img/tendencia-3.jpg" alt="Tendência: vestido azul longo" class="foto-produto">
-                <img src="img/tendencia-4.jpg" alt="Tendência: vestido preto midi" class="foto-produto">
+                <img src="img/tendencia-3.jpg" alt="Tendência: vestido azul longo com laços" class="foto-produto">
+                <img src="img/tendencia-4.jpg" alt="Tendência: vestido rosa floral" class="foto-produto">
             </div>
 
             <a href="https://www.instagram.com/emporio.fashiion" target="_blank" class="botao botao-preto">Veja mais</a>
         </section>
 
-        <!-- ----- Novas Coleções ----- -->
         <section id="novas-colecoes" class="secao">
             <h2>Novas Coleções</h2>
 
             <div class="grade">
-                <img src="img/colecao-1.jpg" alt="Vestido rosa floral" class="foto-produto">
-                <img src="img/colecao-2.jpg" alt="Vestido vermelho com botões" class="foto-produto">
-                <img src="img/colecao-3.jpg" alt="Vestido verde midi" class="foto-produto">
-                <img src="img/colecao-4.jpg" alt="Vestido azul longo" class="foto-produto">
+                <img src="img/colecao-1.jpg" alt="Vestido amarelo floral midi" class="foto-produto">
+                <img src="img/colecao-2.jpg" alt="Vestido preto longo" class="foto-produto">
+                <img src="img/colecao-3.jpg" alt="Blusa amarela com saia midi preta" class="foto-produto">
+                <img src="img/colecao-4.jpg" alt="Vestido rosa com cinto" class="foto-produto">
             </div>
         </section>
 
-        <!-- ----- Sobre Nós ----- -->
         <section id="sobre" class="secao sobre">
             <h2>Sobre Nós</h2>
 
@@ -137,7 +119,6 @@
 
             <p>Hoje, nossas coleções acompanham você em todas as ocasiões:</p>
 
-            <!-- <ul> = lista com marcadores; cada <li> é um item -->
             <ul>
                 <li><strong>Moda Festa:</strong> looks elegantes e marcantes para casamentos, formaturas, aniversários e celebrações especiais.</li>
                 <li><strong>Casual:</strong> peças versáteis e confortáveis para o dia a dia, sem abrir mão do estilo.</li>
@@ -152,14 +133,11 @@
 
     </main>
 
-
-    <!-- ========== RODAPÉ ========== -->
     <footer id="contato" class="rodape">
 
         <div class="rodape-info">
             <img src="img/logo.png" alt="Empório Fashion" class="rodape-logo">
 
-            <!-- <address> é a tag própria para dados de contato -->
             <address>
                 <p><strong>Endereço:</strong> Rua General Glicério, 2763 – São José do Rio Preto – SP<br>
                     CEP 15015-400</p>
@@ -176,7 +154,6 @@
             <p class="copyright">&copy; Copyright 2026 | Empório Fashion</p>
         </div>
 
-        <!-- Mapa do Google incorporado com <iframe> (mostra outra página dentro desta) -->
         <iframe class="mapa"
             src="https://maps.google.com/maps?q=Rua%20General%20Glic%C3%A9rio%2C%202763%2C%20S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%20-%20SP&output=embed"
             title="Mapa da loja Empório Fashion" loading="lazy"></iframe>
