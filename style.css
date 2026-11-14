@@ -222,6 +222,10 @@ h2 {
     object-fit: cover;
 }
 
+.foto-produto:hover {
+    transform: translateY(-5px); 
+}
+
 .cartao {
     width: 230px;
 }
