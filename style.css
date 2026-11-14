@@ -1,22 +1,14 @@
-/* =========================================================
-   ESTILOS DO SITE EMPÓRIO FASHION
-   Cores usadas:
-   rosa claro  #f8c8d2  (cabeçalho)
-   rosa botão  #b5646f
-   verde botão #b9efb4
-   cinza       #d3d3d3  (rodapé)
-   ========================================================= */
+
 
 /* ---------- Configurações gerais ---------- */
 
-/* Tira as margens que o navegador coloca sozinho */
+
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /* a largura passa a incluir borda e espaçamento */
+    box-sizing: border-box; 
 }
 
-/* Faz a página "deslizar" quando clicamos no menu */
 html {
     scroll-behavior: smooth;
 }
@@ -27,7 +19,6 @@ body {
     background-color: #ffffff;
 }
 
-/* Imagens nunca ficam maiores que o espaço disponível */
 img {
     max-width: 100%;
 }
@@ -46,23 +37,23 @@ h2 {
 
 .cabecalho {
     background-color: #f8c8d2;
-    display: flex;                   /* coloca os itens lado a lado */
-    justify-content: space-between;  /* espalha: menu | logo | ícones */
-    align-items: center;             /* centraliza na vertical */
+    display: flex;                   
+    justify-content: space-between;  
+    align-items: center;             
     padding: 10px 20px;
-    position: sticky;                /* o cabeçalho fica preso no topo ao rolar */
+    position: sticky;                
     top: 0;
-    z-index: 10;                     /* fica por cima do resto da página */
+    z-index: 10;                     
 }
 
 .menu a {
     color: #111111;
-    text-decoration: none;  /* tira o sublinhado dos links */
+    text-decoration: none;  
     font-size: 15px;
     margin-right: 12px;
 }
 
-/* :hover = quando o mouse passa por cima */
+
 .menu a:hover {
     color: #b5646f;
 }
@@ -89,8 +80,8 @@ h2 {
     align-items: center;
     margin: 30px 0;
     padding: 50px 8%;
-    border-radius: 250px; /* bordas bem redondas, formato de pílula */
-    background: linear-gradient(#fcd3dc, #ffffff); /* degradê rosa → branco */
+    border-radius: 250px; 
+    background: linear-gradient(#fcd3dc, #ffffff); 
 }
 
 .banner-texto {
@@ -110,17 +101,17 @@ h2 {
 
 .banner-fotos {
     width: 50%;
-    position: relative; /* referência para posicionar a 2ª foto */
+    position: relative; 
     height: 420px;
 }
 
 .banner-fotos img {
     width: 55%;
     height: 330px;
-    object-fit: cover;  /* corta a foto sem deformar */
+    object-fit: cover;  
     border: 2px solid #111111;
     border-radius: 20px;
-    position: absolute; /* posição livre dentro de .banner-fotos */
+    position: absolute; 
 }
 
 .foto-1 {
@@ -175,7 +166,7 @@ h2 {
     background-color: #fff3f5;
     display: flex;
     justify-content: center;
-    gap: 80px;          /* espaço entre os dois itens */
+    gap: 80px;          
     padding: 12px;
 }
 
@@ -194,7 +185,6 @@ h2 {
     text-align: center;
 }
 
-/* O <span> deixa o começo da frase rosa e em outra linha */
 .vantagem span {
     display: block;
     color: #b5646f;
@@ -208,7 +198,6 @@ h2 {
     text-align: center;
 }
 
-/* Grade de fotos lado a lado; flex-wrap deixa "quebrar a linha" */
 .grade {
     display: flex;
     justify-content: center;
@@ -256,7 +245,7 @@ h2 {
 
 .sobre {
     max-width: 800px;
-    margin: 0 auto;     /* centraliza o bloco na tela */
+    margin: 0 auto;     
     text-align: left;
 }
 
@@ -268,7 +257,7 @@ h2 {
 }
 
 .sobre ul {
-    list-style: none;   /* tira as bolinhas da lista */
+    list-style: none;   
 }
 
 
@@ -290,7 +279,7 @@ h2 {
 }
 
 address {
-    font-style: normal; /* o navegador deixa <address> em itálico; aqui tiramos */
+    font-style: normal; 
 }
 
 address p {
@@ -315,13 +304,11 @@ address p {
 }
 
 
-/* =========================================================
-   CELULAR: regras que só valem em telas de até 768px
-   ========================================================= */
+
 @media (max-width: 768px) {
 
     .cabecalho {
-        flex-direction: column; /* um item embaixo do outro */
+        flex-direction: column; 
         gap: 8px;
     }
 
@@ -355,7 +342,7 @@ address p {
         gap: 15px;
     }
 
-    /* No celular, 2 fotos por linha */
+    
     .grade {
         gap: 15px;
     }
