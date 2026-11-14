@@ -301,6 +301,26 @@ address p {
     width: 320px;
     height: 280px;
     border: 2px solid #111111;
+}.foto-produto,
+.cartao img,
+.banner-fotos img,
+.logo img {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.foto-produto:hover,
+.cartao img:hover,
+.banner-fotos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.banner-fotos img:hover {
+    z-index: 2;
+}
+
+.logo img:hover {
+    transform: scale(1.08);
 }
 
 
