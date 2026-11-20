@@ -1,392 +1,489 @@
-
-
 /* ---------- Configurações gerais ---------- */
 
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box; 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 body {
-    font-family: 'Poppins', Arial, sans-serif;
-    color: #111111;
-    background-color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #111111;
+  background-color: #ffffff;
 }
 
 img {
-    max-width: 100%;
+  max-width: 100%;
 }
 
 /* Títulos das seções (Categorias, Tendências...) */
 h2 {
-    font-family: 'Dancing Script', cursive;
-    font-size: 44px;
-    font-weight: 500;
-    text-align: center;
-    margin-bottom: 30px;
+  font-family: "Dancing Script", cursive;
+  font-size: 44px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 30px;
 }
-
 
 /* ---------- Cabeçalho ---------- */
 
+/* ============================================================
+   NAVBAR (Bootstrap)
+   Este bloco usa min-width (mobile-first) porque é
+   baseado no Bootstrap. O RESTO do CSS do projeto usa
+   max-width (desktop-first). Não misturar nos mesmos elementos.
+   Breakpoint do menu hambúrguer: 1286px
+   ============================================================ */
+
 .cabecalho {
-    background-color: #f8c8d2;
-    display: flex;                   
-    justify-content: space-between;  
-    align-items: center;             
-    padding: 10px 20px;
-    position: sticky;                
-    top: 0;
-    z-index: 10;                     
+  background-color: #f8c8d2;
 }
 
-.menu a {
-    color: #111111;
-    text-decoration: none;  
-    font-size: 15px;
-    margin-right: 12px;
+.logo {
+  margin-left: auto;
+  margin-right: auto;
 }
 
-
-.menu a:hover {
-    color: #b5646f;
+.redes a {
+  margin-left: 15px;
 }
 
-.logo img {
-    height: 45px;
+.redes a:hover {
+  opacity: 0.6;
 }
 
-.redes img {
-    width: 30px;
-    margin-left: 12px;
+#menuPrincipal a {
+  color: #111111;
+  text-decoration: none;
+  font-size: 15px;
+  margin-right: 20px;
 }
 
-.redes a:hover img {
-    opacity: 0.6;
+#menuPrincipal a:hover {
+  color: #b5646f;
 }
 
+@media (min-width: 1288px) {
+  .navbar-toggler {
+    display: none;
+  }
+
+  #menuPrincipal {
+    display: flex;
+    flex: 1 1 0;
+    order: 1;
+  }
+
+  .navbar-nav {
+    flex-direction: row;
+  }
+
+  .logo {
+    order: 2;
+    margin: 0;
+  }
+
+  .redes {
+    order: 3;
+    flex: 1 1 0;
+    justify-content: flex-end;
+  }
+}
+
+/* ===== FIM DO NAVBAR (Bootstrap) ===== */
 
 /* ---------- Banner ---------- */
 
 .banner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 30px 0;
-    padding: 50px 8%;
-    border-radius: 250px; 
-    background: linear-gradient(#fcd3dc, #ffffff); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0;
+  padding: 50px 8%;
+  border-radius: 250px;
+  background: linear-gradient(#fcd3dc, #ffffff);
 }
 
 .banner-texto {
-    width: 45%;
+  width: 45%;
 }
 
 .banner-texto h1 {
-    font-size: 40px;
-    line-height: 1.3;
-    margin-bottom: 15px;
+  font-size: 40px;
+  line-height: 1.3;
+  margin-bottom: 15px;
 }
 
 .banner-texto p {
-    font-size: 17px;
-    margin-bottom: 30px;
+  font-size: 17px;
+  margin-bottom: 30px;
 }
 
 .banner-fotos {
-    width: 50%;
-    position: relative; 
-    height: 420px;
+  width: 50%;
+  position: relative;
+  height: 420px;
 }
 
 .banner-fotos img {
-    width: 55%;
-    height: 330px;
-    object-fit: cover;  
-    border: 2px solid #111111;
-    border-radius: 20px;
-    position: absolute; 
+  width: 55%;
+  height: 330px;
+  object-fit: cover;
+  border: 2px solid #111111;
+  border-radius: 20px;
+  position: absolute;
 }
 
 .foto-1 {
-    top: 0;
-    left: 0;
+  top: 0;
+  left: 0;
 }
 
 .foto-2 {
-    bottom: 0;
-    right: 0;
+  bottom: 0;
+  right: 0;
 }
-
 
 /* ---------- Botões ---------- */
 
 .botao {
-    display: inline-block;
-    padding: 10px 22px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-size: 15px;
-    margin-right: 10px;
-    margin-bottom: 10px;
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 15px;
+  margin-right: 10px;
+  margin-bottom: 10px;
 }
 
 .botao:hover {
-    opacity: 0.8;
+  opacity: 0.8;
 }
 
 .botao-rosa {
-    background-color: #b5646f;
-    color: #ffffff;
+  background-color: #b5646f;
+  color: #ffffff;
 }
 
 .botao-verde {
-    background-color: #b9efb4;
-    color: #111111;
+  background-color: #b9efb4;
+  color: #111111;
 }
 
 .botao-preto {
-    background-color: #1e1e1e;
-    color: #ffffff;
-    border-radius: 0;
-    padding: 12px 60px;
-    margin-top: 25px;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  border-radius: 0;
+  padding: 12px 60px;
+  margin-top: 25px;
 }
 
 .botao-preto:hover {
-    background-color: #b5646f;
-    opacity: 1;
+  background-color: #b5646f;
+  opacity: 1;
 }
-
 
 /* ---------- Faixa de vantagens ---------- */
 
 .vantagens {
-    background-color: #fff3f5;
-    display: flex;
-    justify-content: center;
-    gap: 80px;          
-    padding: 12px;
+  background-color: #fff3f5;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 12px;
 }
 
 .vantagem {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .vantagem img {
-    width: 38px;
+  width: 38px;
 }
 
 .vantagem p {
-    font-size: 14px;
-    text-align: center;
+  font-size: 14px;
+  text-align: center;
 }
 
 .vantagem span {
-    display: block;
-    color: #b5646f;
+  display: block;
+  color: #b5646f;
 }
-
 
 /* ---------- Seções de produtos ---------- */
 
 .secao {
-    padding: 60px 5%;
-    text-align: center;
+  padding: 60px 5%;
+  text-align: center;
 }
 
 .grade {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
 }
 
 .foto-produto {
-    width: 230px;
-    height: 340px;
-    object-fit: cover;
+  width: 230px;
+  height: 340px;
+  object-fit: cover;
 }
 
 .foto-produto:hover {
-    transform: translateY(-5px); 
+  transform: translateY(-5px);
 }
 
 .cartao {
-    width: 230px;
+  width: 230px;
 }
 
 .cartao img {
-    width: 100%;
-    height: 340px;
-    object-fit: cover;
-    display: block;
+  width: 230px;
+  height: 340px;
+  object-fit: cover;
+  display: block;
 }
 
 .etiqueta {
-    display: block;
-    background-color: #1e1e1e;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 12px;
-    margin-top: 8px;
-    font-size: 14px;
+  display: block;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 14px;
 }
 
 .etiqueta:hover {
-    background-color: #b5646f;
+  background-color: #b5646f;
 }
 
+#tendencias .grade,
+#novas-colecoes .grade {
+  flex-wrap: nowrap;
+  gap: 30px
+}
+
+#tendencias .foto-produto,
+#novas-colecoes .foto-produto {
+  flex: 1 1 230px;
+  width: 230px;
+  max-width: 230px;
+  min-width: 0;
+  height: auto;
+  object-fit: cover;
+}
 
 /* ---------- Sobre Nós ---------- */
 
 .sobre {
-    max-width: 800px;
-    margin: 0 auto;     
-    text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
 }
 
 .sobre p,
 .sobre li {
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 12px;
 }
 
 .sobre ul {
-    list-style: none;   
+  list-style: none;
 }
-
 
 /* ---------- Rodapé ---------- */
 
+footer {
+  background-color: #d3d3d3;
+  text-align: center;
+}
+
 .rodape {
-    background-color: #d3d3d3;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    padding: 40px 5%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px 5%;
 }
 
 .rodape-logo {
-    width: 200px;
-    margin-bottom: 20px;
+  width: 200px;
+  margin-bottom: 20px;
 }
 
 address {
-    font-style: normal; 
+  font-style: normal;
 }
 
 address p {
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-.rodape .redes img {
-    margin-left: 0;
-    margin-right: 12px;
+  font-size: 14px;
+  margin-bottom: 15px;
 }
 
 .copyright {
-    font-size: 12px;
-    margin-top: 20px;
+  font-size: 12px;
+  margin: 0;
 }
 
 .mapa {
-    width: 320px;
-    height: 280px;
-    border: 2px solid #111111;
-}.foto-produto,
+  width: 320px;
+  height: 280px;
+  border: 2px solid #111111;
+}
+.foto-produto,
 .cartao img,
 .banner-fotos img,
 .logo img {
-    transition: transform 0.3s, box-shadow 0.3s;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
 }
 
 .foto-produto:hover,
 .cartao img:hover,
 .banner-fotos img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
 }
 
 .banner-fotos img:hover {
-    z-index: 2;
-}.foto-produto,
+  z-index: 2;
+}
+
+.foto-produto,
 .cartao img {
-    border: 2px solid #111111;
-    border-radius: 20px;
+  border: 2px solid #111111;
+  border-radius: 20px;
 }
 
 .logo img:hover {
-    transform: scale(1.08);
+  transform: scale(1.08);
 }
 
+@media (min-width: 769px) and (max-width: 1287px) {
+  .navbar .container-fluid {
+    position: relative;
+  }
 
+  .navbar .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+  }
+
+  .navbar .redes {
+    margin-left: auto;
+  }
+}
 
 @media (max-width: 768px) {
+  .logo img {
+    margin-left: 50px;
+  }
 
-    .cabecalho {
-        flex-direction: column; 
-        gap: 8px;
-    }
+  .redes i {
+    font-size: 25px;
+  }
 
-    .menu {
-        text-align: center;
-    }
+  .redes a {
+    margin: 3px;
+  }
 
-    .banner {
-        flex-direction: column;
-        border-radius: 40px;
-        padding: 30px 6%;
-    }
+  .banner {
+    flex-direction: column;
+    border-radius: 40px;
+    padding: 30px 6%;
+  }
 
-    .banner-texto,
-    .banner-fotos {
-        width: 100%;
-    }
+  .banner-texto,
+  .banner-fotos {
+    width: 100%;
+  }
 
-    .banner-texto h1 {
-        font-size: 30px;
-    }
+  .banner-texto h1 {
+    font-size: 30px;
+  }
 
-    .banner-fotos {
-        height: 360px;
-        margin-top: 20px;
-    }
+  .banner-fotos {
+    height: 360px;
+    margin-top: 20px;
+  }
 
-    .vantagens {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
+  .vantagens {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
 
-    
-    .grade {
-        gap: 15px;
-    }
+  .grade {
+    gap: 15px;
+  }
 
-    .foto-produto,
-    .cartao {
-        width: 45%;
-    }
+  .foto-produto,
+  .cartao {
+    width: 150px;
+  }
 
-    .foto-produto,
-    .cartao img {
-        height: 240px;
-    }
+  .foto-produto,
+  .cartao img {
+    width: 150px;
+    height: 240px;
+  }
 
-    .mapa {
-        width: 100%;
-    }
+  .etiqueta {
+    width: 150px;
+  }
+
+  .mapa {
+    width: 100%;
+  }
+
+  #tendencias .grade,
+  #novas-colecoes .grade {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px 10px 25px;
+    gap: 15px;
+  }
+
+  #tendencias .foto-produto,
+  #novas-colecoes .foto-produto {
+    flex: 0 0 150px;
+    width: 150px;
+    height: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo img {
+    width: 155.85px;
+    height: 28px;
+    margin-left: 30px;
+  }
+
+  .redes i {
+    font-size: 17px;
+  }
+
+  .vantagem {
+    flex-direction: column;
+  }
+
+  .vantagens {
+    gap: 35px;
+  }
 }
