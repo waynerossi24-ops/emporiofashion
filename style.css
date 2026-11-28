@@ -153,26 +153,26 @@ a {
 
 /* Campo fechado */
 
+/* Campo de pesquisa fechado */
 .pesquisa-navbar {
   display: flex !important;
   position: absolute;
   top: 50%;
-  right: 100%;
+  right: 0;
   transform: translateY(-50%);
   width: 0;
   opacity: 0;
   overflow: hidden;
   pointer-events: none;
-  background: transparent !important;
+  background: var(--rosa-claro);
   border-bottom: 1px solid var(--rosa-vinho);
   transition: width 0.3s ease, opacity 0.3s ease;
-  z-index: 9999;
+  z-index: 1001;
 }
 
-/* Campo aberto */
-
+/* Campo de pesquisa aberto */
 .pesquisa-navbar.ativa {
-  width: 170px;
+  width: 180px;
   opacity: 1;
   pointer-events: auto;
 }
@@ -1124,8 +1124,9 @@ address {
   }
 
   .logo img {
-    height: 42px;
-    max-width: 180px;
+    height: 38px;
+    max-width: 130px;
+    width: auto;
   }
 
   .redes {
@@ -1463,8 +1464,9 @@ address {
   /* Logo */
 
   .logo img {
-    height: 35px;
-    max-width: 145px;
+    height: 32px;
+    max-width: 110px;
+    width: auto;
   }
 
   /* Redes */
